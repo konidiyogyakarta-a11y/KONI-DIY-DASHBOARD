@@ -1,0 +1,12 @@
+PAKET PWA DASHBOARD ADMINISTRASI KONI DIY
+
+1. Buat repository GitHub baru, misalnya koni-diy-dashboard.
+2. Upload seluruh isi folder ini ke root repository.
+3. Buka Settings > Pages.
+4. Pilih Deploy from a branch, branch main, folder /(root), lalu Save.
+5. Tunggu GitHub Pages menerbitkan alamat HTTPS.
+6. Buka alamat GitHub Pages melalui Chrome Android.
+7. Tekan INSTALL APLIKASI jika tersedia. Jika tidak, menu Chrome > Tambahkan ke layar utama.
+8. Tombol BUKA DASHBOARD KONI DIY membuka web app Apps Script yang sudah ada.
+
+Catatan: Paket ini memasang halaman peluncur sebagai aplikasi. Dashboard utama tetap berjalan di Google Apps Script dan dibuka melalui tombol BUKA DASHBOARD.
