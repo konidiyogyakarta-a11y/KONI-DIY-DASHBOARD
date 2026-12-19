@@ -3,7 +3,7 @@
   "name": "Dashboard Administrasi KONI DIY",
   "short_name": "KONI DIY",
   "description": "Dashboard Administrasi KONI DIY",
-  "start_url": "./index.html?launch=3",
+  "start_url": "https://script.google.com/macros/s/AKfycbwOgjTeCntDxBcDaYsoRNd7ABFb62e-nOiPH-Oks19MuuOoQpefCDDm-D_Da5qcAD_O/exec",
   "scope": "./",
   "display": "standalone",
   "background_color": "#071b50",
